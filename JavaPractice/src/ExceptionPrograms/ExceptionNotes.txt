@@ -1,0 +1,68 @@
+What is Exception?
+
+We can recover from Exceptions.
+We should not handle or can not recover from Errors.
+
+Exception types
+1) Checked or Compile time exceptions    => FileNotFoundException, IOException
+2) Unchecked or Runtime exception        => NPE AME
+
+When Compiler forces developer to handle the exception at Compile time,
+that exception is called as Compile time exception.
+
+
+
+Note: Whether its Checked or Unchecked Exception is handled at Runtime only.
+
+Exception handling
+1) Using try/catch/finally block   => we are handling that exception
+2) Using throw or throws           => we are just warning that this method might cause exception
+                                        and any developer who is calling that method needs to handle it.
+What is exception propagation?
+
+
+
+Combination 1) try with catch
+Combination 2) try with catch and finally
+Combination 3) try with finally
+
+Whether exception occurs or not I want to execute some code. How?
+
+Java Program
+divide => 2 int parameters
+
+Unwanted or unexpected event?
+
+400 KM
+
+300 KM tyre puncture => travel continue
+300 KM major accident => stopped travel
+
+Notepad++
+
+classnotfoundexception vs noclassdeffounderror in java
+
+2 .java files
+
+public class A{
+
+    void show(){
+
+    }
+
+}
+
+
+public class B{
+
+    psvm(){
+        A a = new A();
+        a.show();
+    }
+}
+
+A.java
+B.java
+
+A.class   => delete
+B.class   => run

@@ -1,0 +1,65 @@
+Mutable version of String class?
+StringBuffer vs StringBuilder
+
+Thread
+
+StringBuffer append(CharSequence s, int start, int end)
+
+public StringBuilder append(CharSequence s, int start, int end) {
+        super.append(s, start, end);
+        return this;
+}
+
+public synchronized StringBuffer append(CharSequence s, int start, int end)
+    {
+        toStringCache = null;
+        super.append(s, start, end);
+        return this;
+    }
+
+
+Synchronization or thread safe
+
+
+What is String?
+Inbuilt class
+
+"JAVA" = > sequence of characters
+
+Different ways of Creating String object?
+1) using new keyword
+String s = new String("Test");
+
+2) String literal
+String s = "Java";
+
+String is Immutable class.
+
+What do you mean by Immutable in Java?
+Once we create an Object we can not modify that object.
+If we try to modify it, it will create new Object.
+
+
+Why String is most commonly used class in Java?
+Why we can create String class using new and literals?
+
+
+class Indian{
+    String firstName;
+    String lastName;
+    long mobileNumber;
+
+    psvm(){
+        Indian ind1 = new Indian();
+        ind1.setFirstName("Test");
+        ind1.setLastName("Java");
+        ind1.setMobileNumber(123123123);
+
+        ind1.setLastName("Java Programming");
+        //
+
+        //
+
+    }
+
+}

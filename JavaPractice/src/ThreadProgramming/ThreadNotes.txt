@@ -1,0 +1,50 @@
+Thread Life cycle
+
+
+1) Extends Thread class
+        vs
+2) Implements Runnable interface
+
+Executor framework
+
+
+Thread is a separate path of execution within a process.
+
+Writing a java program is a process
+
+    Spelling check  T1
+    variable usage check  T2
+    Auto Save T3
+    auto compile check T4
+    run T5
+    memory check
+
+
+Ram     => truck
+Shyam   => bulldozer
+
+Ram wants Bulldozer but does not want to share truck
+Shyam wants truck but not sharing bulldozer
+
+Deadlock
+
+third party => synchronized
+
+concurrent level  => threads
+thread dump =>
+memory dump =>
+profiling tools => jProfiler/ eclipse MAT
+
+
+producer
+consumer        n         
+
+car factory     => Cars   Thread1    => demands
+show room       => Cars                            showroom is full of cars   showroom does not have any cars
+customer        => Cars   Thread2   => available
+
+when there is no customer we should not produce cars                      =>  producer wait
+car factory stops producing cars then customer will not get any cars      =>  consumer should wait
+
+
+

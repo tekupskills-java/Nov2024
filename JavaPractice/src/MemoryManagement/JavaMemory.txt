@@ -1,0 +1,17 @@
+Memory
+1) Stack
+2) Heap
+
+ABCD abc = new ABCD();
+Object always resides in Heap memory.
+
+Object are always created at runtime.
+
+Application is up and running, objects will live in memory.
+Once we stop the application, what should happen?
+
+GC => System.gc();  => does not guarantee that OS will start Garbage collection process.
+
+Compiler?
+Interpreter?
+

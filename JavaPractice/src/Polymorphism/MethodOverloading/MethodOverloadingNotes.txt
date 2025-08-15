@@ -1,0 +1,8 @@
+What is method overloading?
+Method overloading in Java means having two or more methods
+(or functions) in the same class with the same name and different arguments (or parameters).
+
+
+
+At compile-time only, based upon the number of params we are passing Compiler will know which
+method Compiler is going to call and that's why method Overloading is also called as Compile-time polymorphism.

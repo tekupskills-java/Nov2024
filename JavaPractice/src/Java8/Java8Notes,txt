@@ -1,0 +1,60 @@
+Java 8 features
+1) Functional interface
+2) Lambda expression
+3) Stream APIs
+4) Method reference
+5) Optional class  => NPE
+
+
+Functional interface or SAM(Single Abstract Method) interface
+The interface which contains only 1 abstract method are called as SAM/Functional interface
+
+1) default methods   => why we need defaults methods in interface?
+2) static methods   => why we need static methods in interface?
+
+How can resolve diamond problem using Java 8 interface?
+
+2 interface A and B => both contains same default method(ex test())
+
+class Test implements A and B
+Now I want to override test() method?
+
+difference between interface and abstract class after java 8?
+
+
+	interface ABCD{
+
+		void test1();
+		void test2();
+		//void test3();
+
+		default void test3(){
+
+		}
+	}
+
+
+	5 classes implements ABCD interface
+
+	Backward compatibility => mobile OS updates  =>
+
+	update  => new feature or existing feature improvement or bug/defect fixing
+
+
+
+interface A1{
+	default void test(){
+	    sout("test method of A1 interface ");
+	}
+}
+
+interface A2{
+	default void test(){
+	    sout("test method of A2 interface ");
+	}
+}
+
+class ABCD implements A1, A2{
+
+    A1.super.test();
+}

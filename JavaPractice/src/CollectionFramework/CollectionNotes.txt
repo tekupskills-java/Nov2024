@@ -1,0 +1,30 @@
+what is framework?
+
+Collection framework?
+
+why should we use it?
+
+simple scenarios => 10000 / 10 cr numbers => sort them   =>
+
+collection framework hierarchy?
+
+classes and interfaces present in collection framework
+
+fail-safe vs fail-fast iterators
+fail-safe vs fail-fast collections
+
+comparable vs comparator (anonymous classes) (Lambda => streams APIs)
+
+Map hierarchy
+HM internal working    =>
+
+List interface
+1) ArrayList   =>
+2) LinkedList  =>
+3) Vector
+
+
+Set interface
+1) HashSet
+2) LinkedHashSet
+3) TreeSet

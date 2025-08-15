@@ -1,0 +1,15 @@
+What is Encapsulation?
+Encapsulation is nothing but wrapping data member(Variables) and
+methods together in single Unit, which is class.
+
+How do we achieve encapsulation?
+We make data members/variables private, and to access those private variables we provide public
+getters and setters methods.
+
+Why should we use Encapsulation?
+
+
+class => variables / methods
+fully encapsulated?
+
+

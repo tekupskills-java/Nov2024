@@ -1,0 +1,24 @@
+Polymorphism  =>
+Poly       =>Many
+morphism   =>Forms
+
+same person => talk, walk, read, sleep
+
+Mobile => Calculator, Camera, Music Player, calling
+
+										Anjali
+				Son/daughter sister/brother father/mother grandpa/grandma  student friends
+
+
+Types
+1)Method Overloading / Compile-time polymorphism /static binding/ early binding
+2)Method Overriding / Runtime polymorphism / Dynamic binding / late binding
+
+
+What is method signature?
+Method Signature is the combination of a method's name and its parameter list.
+
+public void test(int a, String ab){
+    System.out.println("Test method");
+}
+

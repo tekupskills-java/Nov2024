@@ -1,0 +1,19 @@
+
+Array   => Collection  => Stream
+
+
+Lazy loading    =>
+Eager Loading   =>
+
+class Student {
+
+String name;
+String address;
+long salary;
+//setters getters
+
+    String returnStudentName(Student student){
+         return student.getName();
+    }
+}
+

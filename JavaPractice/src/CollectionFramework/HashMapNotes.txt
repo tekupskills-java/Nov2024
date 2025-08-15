@@ -1,0 +1,67 @@
+
+        //When we want to store values in Key/Value format we use Map interface
+        //Map does not allow duplicates Keys => it will replace older Value with new Value
+        //In HashMap we can store 1 Null as Key
+        //We can store duplicate Values in Map
+        //In Map, we don't maintain insertion order
+
+        //put()   => storing
+        //get()   => retrieval/to get value
+
+Case 1:
+
+    When Keys are same/duplicate in HashMap, what should happen?
+    Ans: It will replace/override older value with new value
+
+
+Case 2:
+
+    When Keys are different but returning same hashCode value, what should happen?
+    Ans:
+
+    called as Hash collision
+
+    map.get("Key3");  => hashCode => indexFor() => index => equals()
+    map.put("Key3", "Value999");  =>  => hashCode => indexFor() => index =>
+
+
+I have 100 different Keys =>  98 Keys we got Unique value but for 2 Keys we got same hashCode
+
+
+if equals method is implemented by class, it will check for content.    => String
+If equals method not implemented by class, it will check for reference. => SB
+
+class 20 students  => roll number => A = 1  A1 = 2
+                                     B = 2  B = 3
+                                     C = 3
+                                     D = 4
+                                     E = 5
+
+                                     Z = 20  Z = 25
+
+class size increased 25 students (A1,B1, C1,D1,E1)
+
+dynamic
+HashMap =  16
+load factor = 0.75  ?  12 if we put this number
+HashMap size gets increased = 32
+we re-generate hashcode of for existing entries and this is called as re-hashing
+
+
+Hash Collision  => different keys but same hashCode => Linked List
+
+Array = size
+
+16  4
+Dam => 100 %   => 70
+
+CHM => 16 size  => 16 segments = 1 Segment = 1 HashMap
+
+CHM guarantees thread safety only when 1 thread access 1 segment.
+If more than 1 thread tries to access same Segment then it might cause Data consistency and other issues.
+
+
+
+
+
+
