@@ -67,6 +67,10 @@ class Thread3 extends Thread {
         this.p = p;
     }
 
+    Thread3(Power p, String name) {
+        this.p = p;
+    }
+
     public void run() {
         p.printPower(3);
     }
