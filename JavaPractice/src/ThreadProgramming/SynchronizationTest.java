@@ -72,9 +72,12 @@ class Thread3 extends Thread {
     }
 }
 
+
+
 //Deadlock
 //producer consumer
 //wait() notify() and notifyAll()
 //anonymous class implementation
 
 //class implements 1 interface
+//class implements 1 interface//class implements 1 interface
